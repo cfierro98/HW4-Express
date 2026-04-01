@@ -1,0 +1,34 @@
+<%- include('partials/head.ejs') %>
+
+<style>
+    body { 
+        background-size: cover;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+</style>
+
+<body>
+
+<h1> Exploring Computer Science </h1>
+<%- include('partials/nav.ejs') %>
+
+<div class="info-section">
+    <p>Computer science is the study of Computers and Computational Systems. It’s a wide‑ranging field that covers everything from the algorithms behind software, to the way programs interact with hardware, to the design and development of efficient, well‑structured applications.</p>
+
+    <p>Computer scientists rely on mathematical reasoning, algorithmic thinking, and strong programming skills to analyze how computers process information and to create new software, tools, and technologies.</p>
+
+    <br />
+
+    <img src="/img/cs.png" width="370">
+    <p class="img-credit"><em>Image from ar.inspiredpencil.com</em></p>
+    <br>
+    <h2>"<%= quote.quote %>"</h2>
+    <p>— <%= quote.author %></p>
+</div>
+
+</body>
+
+<%- include('partials/footer.ejs') %>

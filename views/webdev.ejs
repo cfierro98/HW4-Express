@@ -1,0 +1,60 @@
+<%-   include('partials/head.ejs') %>
+<link href="css/styles.css" rel="stylesheet">
+
+<body>
+
+<h1> Exploring Computer Science </h1>
+<%- include('partials/nav.ejs') %>
+<h2>Web Development</h2>
+
+ </header>
+
+    <main>
+
+        <div class="info-section">
+        <p>Web Development is the creation, building, and maintaining of websites and applications.</p>
+            <p>It can be classified into two main categories: Front-End and Back-End</p>
+            <img src="img/webdev.png" width="400">
+            <p class="img-credit"><em>Image from vecteezy.com</em></p>
+
+
+            <h3>Front-End Development</h3>
+            <p>Front-End development, or client-side development, focuses on user interface and the visual aspects of a website or application.</p>
+            <p>Front-End developers use HTML, CSS, and JavaScript to design the layout and interactive elements of their websites.</p>
+
+            <p> Random Generated Hex Color</p>
+
+<div id="colorBox"
+     style="width:150px; height:150px; background:<%= color %>; border-radius:10px;">
+</div>
+
+<p><%= color %></p>
+
+<script>
+document.getElementById("newColorBtn").addEventListener("click", async () => {
+    const response = await fetch("/api/color");
+    const data = await response.json();
+
+    document.getElementById("colorBox").style.background = data.color;
+    document.getElementById("colorText").textContent = data.color;
+});
+</script>
+
+
+            <br>
+
+            <h3>Back-End Development</h3>
+            <p>Back-End development, or server-side development, deals with servers, databases, and application logic.</p>
+            <p>Back-End developers focus on what happens behind the scenes, rather than what the user sees.</p>
+            <p>They use programs such as Python, Java, and Node.js to handle all server-side operations.</p>
+
+            <br>
+
+            <h3>Honorable Mention: Full-Stack Development</h3>
+            <p>Full-Stack development involves working on both the front-end and back-end of applications.</p>
+            <p>Full-Stack developers have the ability to create entire websites by handling servers and databases and also the design aspect of their applications.</p>
+
+        </div>
+
+    </main>
+    <%- include('partials/footer.ejs') %>

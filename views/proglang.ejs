@@ -1,0 +1,53 @@
+<%-   include('partials/head.ejs') %>
+<link href="css/styles.css" rel="stylesheet">
+
+<body>
+
+<h1> Exploring Computer Science </h1>
+<%- include('partials/nav.ejs') %>
+<h2>Programming Languages</h2>
+
+ </header>
+
+    <main>
+
+        <div class="info-section">
+         <main class="intro">
+        <div>
+            <p>Programming Languages is a system of notation used to write computer programs.</p>
+            <p>It allows for humans to communicate with computers and control its behaviors.</p>
+            <img src="img/programming.png">
+            <p class="img-credit"><em>Image from iStockPhoto.com</em></p>
+
+            <div class="info-section">
+                <h3>Key components of a programming language include:</h3>
+                <p><strong>Syntax:</strong> Specifies how characters are arranged to form valid statements and expressions.</p>
+                <pre><code>print("Hello, world!")</code></pre>
+
+                <p><strong>Data Types:</strong> Values stored and manipulated in a program such as integers, strings, booleans, etc.</p>
+                <pre><code>
+name = "Claudia"   #string
+age = 28           #integer
+isStudent = true   #boolean
+                </code></pre>
+
+                <p><strong>Control Structures:</strong> Statements that control the flow of a program.</p>
+                <pre><code>
+if num % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+                </code></pre>
+
+                <h3>Popular Programming Languages:</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>C++</li>
+                    <li>JavaScript</li>
+                </ul>
+            </div>
+        </div>
+
+    </main>
+     <%- include('partials/footer.ejs') %>
